@@ -16,11 +16,11 @@ Se perguntarmos a uma pessoa aleatória se já praticou ou pratica o consumo con
 
 Diante dessa conjuntura, para chegar ao problema propriamente dito, tem-se a produção em que é necessário retirar matérias primas da natureza e transportá-las, fazendo grande uso de energia elétrica e de água. Tudo isso, gera emissão de gases poluentes, degradação, devastação e poluição ambiental, consequentemente a destruição do ecossistema. Como é possível um planeta suportar um sistema em que a lei vigente é: “use, descarte, compre sempre o novo ou esteja sempre na moda”?  Estamos destruindo a Terra para satisfazermos nossos prazeres supérfluos, que incentiva o desperdício e gera uma enorme quantidade de lixo. Para que esse revés seja solucionado criamos a ferramenta "TROCAS", a qual incentivará os usuários a trocarem pertences que estejam em bom estado ao invés de descarta-los.
 
-Equipe 
+# Equipe: 
 Monique Santos da Silva 
 Renata Cascaval Alves 
 
-Orientadores 
+# Orientadores : 
 Ana Paula Giancoli
 
 
